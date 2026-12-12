@@ -1,1 +1,1 @@
-
+Project 1 of the Artificial Neural Networks (ANN) course: an MLP built from scratch in NumPy with hand-written backpropagation, verified by a gradient check. Trained on MNIST and improved with He init, ReLU, Momentum, Adam, L2, Dropout, and early stopping.
